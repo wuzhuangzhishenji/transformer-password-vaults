@@ -1,0 +1,10 @@
+{
+  "source": "https://zenodo.org/records/15710727",
+  "version": "v2",
+  "files": {
+    "core/transformer_pii_v2/model.py": "2117e5410a7e4ba8767d25aa8de6471fa24e4e866f7fb0df16c3a69e052e4faf",
+    "core/transformer_pii_v2/train_config.py": "c7936e1deb58197301fb819aa7e0b88397655e83f1689d9cb5427ea15d2af085",
+    "util/ddp.py": "42224096be323d6d0fe8257d9f92f6c5ebf34d7dfee2f0cd404c4fad8fbaaf49",
+    "util/transformer.py": "be573301d1ac4cdef9be0bee75f1d0aa4f97f332edc4e022d07fb9042f903184"
+  }
+}

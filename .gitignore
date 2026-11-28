@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.cache/
+runs/
+*.pt
+*.pth
+*.ckpt
+*.tmp
+*.log
+~$*.docx
+.DS_Store
+Thumbs.db

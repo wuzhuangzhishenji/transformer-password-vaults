@@ -1,0 +1,45 @@
+{
+  "status": "completed",
+  "paper_results_reproduced": false,
+  "config": {
+    "seed": 114514,
+    "train_samples": 32768,
+    "val_samples": 1024,
+    "test_samples": 1024,
+    "epochs": 3,
+    "effective_batch": 32,
+    "learning_rate": 0.0001,
+    "warmup_ratio": 0.05,
+    "validation_interval": 200,
+    "generated_vaults": 1000,
+    "temperature": 1.0,
+    "device": "cuda",
+    "smoke": false
+  },
+  "hardware": {
+    "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "ram_bytes": 16342155264,
+    "vram_bytes": 8585216000
+  },
+  "python": "3.10.20",
+  "torch": "2.3.0+cu118",
+  "cuda_runtime": "11.8",
+  "dependencies": {
+    "numpy": "1.24.4",
+    "pytorch-lightning": "2.2.4",
+    "psutil": "6.1.1"
+  },
+  "started_at": "2026-11-28T16:43:11.873859+08:00",
+  "budget_seconds": 7200,
+  "budget_note": "Includes preparation, benchmark, training and evaluation; downloads excluded. Safe checkpoint writes may overrun slightly.",
+  "precision": "torch.bfloat16",
+  "source_integrity_passed": true,
+  "duration_seconds": 1676.4839999999967,
+  "resources": {
+    "process_ram_mib": 994.3203125,
+    "available_ram_mib": 6459.0234375,
+    "peak_allocated_mib": 2205.28076171875,
+    "peak_reserved_mib": 2402.0
+  },
+  "source": "Local experiment on the released synthetic dataset; no paper-level security evaluation."
+}

@@ -1,0 +1,106 @@
+{
+  "scope": "released synthetic-data generation experiment only",
+  "paper_results_reproduced": false,
+  "reference": {
+    "vault_count": 1024,
+    "password_count": 3088,
+    "length_distribution": {
+      "3": 0.0006476683937823834,
+      "4": 0.008419689119170985,
+      "5": 0.018134715025906734,
+      "6": 0.172279792746114,
+      "7": 0.15349740932642486,
+      "8": 0.19948186528497408,
+      "9": 0.16871761658031087,
+      "10": 0.12597150259067358,
+      "11": 0.059909326424870464,
+      "12": 0.04209844559585492,
+      "13": 0.02104922279792746,
+      "14": 0.012305699481865285,
+      "15": 0.007124352331606218,
+      "16": 0.0048575129533678756,
+      "17": 0.0012953367875647669,
+      "18": 0.0012953367875647669,
+      "19": 0.0019430051813471502,
+      "20": 0.0009715025906735751
+    },
+    "character_type_distribution": {
+      "digits": 0.3694948186528497,
+      "with_symbols": 0.06865284974093264,
+      "letters_digits": 0.4109455958549223,
+      "letters": 0.15090673575129535
+    },
+    "mean_password_length": 8.504857512953368,
+    "mean_within_vault_reuse": 0.24691258990575432,
+    "near_variant_fraction_of_distinct_pairs": 0.10313390313390314,
+    "digit_suffix_fraction": 0.7056347150259067,
+    "letter_run_3_fraction": 0.49676165803108807
+  },
+  "generated": {
+    "vault_count": 1000,
+    "password_count": 2992,
+    "length_distribution": {
+      "3": 0.0016711229946524064,
+      "4": 0.004010695187165776,
+      "5": 0.03108288770053476,
+      "6": 0.09792780748663102,
+      "7": 0.17613636363636365,
+      "8": 0.170120320855615,
+      "9": 0.17346256684491979,
+      "10": 0.12065508021390374,
+      "11": 0.08656417112299465,
+      "12": 0.05614973262032086,
+      "13": 0.030080213903743314,
+      "14": 0.01804812834224599,
+      "15": 0.013368983957219251,
+      "16": 0.009358288770053475,
+      "17": 0.00267379679144385,
+      "18": 0.002339572192513369,
+      "19": 0.0016711229946524064,
+      "20": 0.002005347593582888,
+      "21": 0.001336898395721925,
+      "22": 0.0006684491978609625,
+      "23": 0.00033422459893048126,
+      "25": 0.00033422459893048126
+    },
+    "character_type_distribution": {
+      "digits": 0.3790106951871658,
+      "letters_digits": 0.40106951871657753,
+      "letters": 0.16209893048128343,
+      "with_symbols": 0.057820855614973264
+    },
+    "mean_password_length": 8.963903743315509,
+    "mean_within_vault_reuse": 0.2563876984126984,
+    "near_variant_fraction_of_distinct_pairs": 0.2338235294117647,
+    "digit_suffix_fraction": 0.7219251336898396,
+    "letter_run_3_fraction": 0.5
+  },
+  "token_prediction": {
+    "unigram_test_nll": 3.4360210037216836,
+    "initial_test_nll": 5.3086404636980005,
+    "trained_test_nll": 1.8768457735885709
+  },
+  "structure_valid_fraction": 1.0,
+  "seen_train_password_fraction": 0.05013368983957219,
+  "seen_train_vault_fraction": 0.004,
+  "length_total_variation": 0.1137108281843119,
+  "character_type_total_variation": 0.020708071264304146,
+  "generation": {
+    "requested": 1000,
+    "completed": 1000,
+    "status": "completed",
+    "forced_length_endings": 1,
+    "forced_ending_fraction": 0.00033422459893048126,
+    "temperature": 1.0,
+    "cache": {
+      "max_absolute_difference": 1.430511474609375e-06,
+      "passed": true
+    },
+    "used_cache": true,
+    "duration_seconds": 306.2179999999935
+  },
+  "learning_checks": {
+    "beats_initial": true,
+    "beats_character_unigram": true
+  }
+}
