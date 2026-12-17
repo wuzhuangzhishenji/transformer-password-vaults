@@ -1,0 +1,24 @@
+{
+  "scope": "Synthetic DTE only. No encryption or security evaluation.",
+  "environment": {
+    "checkpoint": "537d30eed27fbcd465a4f2f1e6852345bcab7796d590b8ae628f133e244a74bd",
+    "split": "2c1fd61d86b19ef5e00b4c1224fe52a7353b00eee2d749fb24339fcae32b8f98",
+    "codec": "30adc720cc31482f5aa839ee207109c0855ff3d5e56ee0784afe93267ae4ef33",
+    "torch": "2.3.0+cu118",
+    "python": "3.10.20",
+    "device": "NVIDIA GeForce RTX 4060 Laptop GPU"
+  },
+  "sample_count": 128,
+  "distinct_indices": 128,
+  "entries": 398,
+  "bytes": 39800,
+  "exact": 128,
+  "valid_random": 128,
+  "two_distinct_demo_seeds": true,
+  "first_random_repeatable": true,
+  "mean_ms_per_vault": {
+    "encode_ms": 243.61,
+    "decode_ms": 265.27,
+    "random_ms": 274.8
+  }
+}

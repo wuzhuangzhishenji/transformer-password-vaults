@@ -1,0 +1,16 @@
+{
+  "base": "20261128_164307_c1a19d",
+  "checkpoint_sha256": "537d30eed27fbcd465a4f2f1e6852345bcab7796d590b8ae628f133e244a74bd",
+  "split_sha256": "2c1fd61d86b19ef5e00b4c1224fe52a7353b00eee2d749fb24339fcae32b8f98",
+  "seed": 114514,
+  "train": 32768,
+  "validation": 1024,
+  "epochs": 3,
+  "batch": 32,
+  "peak_lr": 0.01,
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "torch": "2.3.0+cu118",
+  "parameter_count": 27648,
+  "frozen_base": true,
+  "selection": "lowest FP32 validation NLL among epochs 1..3; compare with untouched base"
+}

@@ -1,0 +1,33 @@
+{
+  "base": "20261128_164307_c1a19d",
+  "checkpoint_sha256": "537d30eed27fbcd465a4f2f1e6852345bcab7796d590b8ae628f133e244a74bd",
+  "split_sha256": "2c1fd61d86b19ef5e00b4c1224fe52a7353b00eee2d749fb24339fcae32b8f98",
+  "torch": "2.3.0+cu118",
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "seed": 114514,
+  "epochs": 3,
+  "train": 32768,
+  "validation": 1024,
+  "batch": 32,
+  "top_layers": 2,
+  "lr": 1e-05,
+  "aux_head_lr": 0.0005,
+  "weights": {
+    "control": 0.0,
+    "aux05": 0.05,
+    "aux10": 0.1,
+    "aux20": 0.2
+  },
+  "labels": [
+    "reuse",
+    "variant",
+    "other"
+  ],
+  "selection": "fixed three epochs for all arms, minimum final validation character NLL among aux arms",
+  "holdout": "test[2048:3072]",
+  "generation_seeds": [
+    2701,
+    2702,
+    2703
+  ]
+}

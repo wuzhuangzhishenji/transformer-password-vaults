@@ -1,0 +1,156 @@
+{
+  "scope": "synthetic data only; functional evaluation, no security conclusions",
+  "A": "original trained model",
+  "B": "frozen A + entry and local embeddings",
+  "selection": {
+    "baseline": 1.9441452372593218,
+    "best": 1.9417640309943827,
+    "selected_epoch": 3,
+    "seconds": 108.78099999999904,
+    "peak_reserved_mib": 3658.0
+  },
+  "split": "test[1024:2048] (zero-based, half-open)",
+  "pairing": "same sizes and uniforms",
+  "sampling": "FP32 softmax, temperature 1, printable ASCII, nonempty, forced end at 25",
+  "seeds": [
+    1901,
+    1902,
+    1903
+  ],
+  "nll": {
+    "tokens": 29829,
+    "A": 1.8833915970440487,
+    "B": 1.8809579073745353,
+    "B_minus_A": -0.0024336896695134435,
+    "paired_95pct_bootstrap": [
+      -0.00336150980255793,
+      -0.0015185139012012518
+    ]
+  },
+  "groups": {
+    "all": {
+      "n_reference": 1024,
+      "reference": {
+        "near_pct": 9.056192034915439,
+        "reuse_pct": 25.53455171130955,
+        "mean_length": 8.603670315518352,
+        "near_pairs": 166,
+        "distinct_pairs": 1833
+      },
+      "A": {
+        "near_pct": 22.02925045703839,
+        "reuse_pct": 25.81991205770501,
+        "mean_length": 8.951491736424126,
+        "near_pairs": 1446,
+        "distinct_pairs": 6564
+      },
+      "B": {
+        "near_pct": 22.178744717483173,
+        "reuse_pct": 25.937952112268515,
+        "mean_length": 8.844923803391286,
+        "near_pairs": 1417,
+        "distinct_pairs": 6389
+      },
+      "near_B_minus_A_pp": 0.14949426044478287,
+      "near_B_minus_A_95pct_bootstrap_pp": [
+        -1.73179506287822,
+        2.0999958310983264
+      ],
+      "reuse_B_minus_A_pp": 0.11804005456349197
+    },
+    "2": {
+      "n_reference": 605,
+      "reference": {
+        "near_pct": 13.186813186813186,
+        "reuse_pct": 19.917355371900825,
+        "mean_length": 8.571900826446281,
+        "near_pairs": 48,
+        "distinct_pairs": 364
+      },
+      "A": {
+        "near_pct": 27.01688555347092,
+        "reuse_pct": 20.633608815426996,
+        "mean_length": 8.930027548209367,
+        "near_pairs": 288,
+        "distinct_pairs": 1066
+      },
+      "B": {
+        "near_pct": 27.229601518026566,
+        "reuse_pct": 20.96418732782369,
+        "mean_length": 8.748760330578513,
+        "near_pairs": 287,
+        "distinct_pairs": 1054
+      },
+      "near_B_minus_A_pp": 0.21271596455564534,
+      "near_B_minus_A_95pct_bootstrap_pp": [
+        -2.1255847698492683,
+        2.5594013649493856
+      ],
+      "reuse_B_minus_A_pp": 0.33057851239669417
+    },
+    "3-4": {
+      "n_reference": 274,
+      "reference": {
+        "near_pct": 13.278008298755188,
+        "reuse_pct": 29.47080291970805,
+        "mean_length": 8.656666666666666,
+        "near_pairs": 64,
+        "distinct_pairs": 482
+      },
+      "A": {
+        "near_pct": 23.893229166666668,
+        "reuse_pct": 30.77858880778588,
+        "mean_length": 8.892222222222221,
+        "near_pairs": 367,
+        "distinct_pairs": 1536
+      },
+      "B": {
+        "near_pct": 24.56140350877193,
+        "reuse_pct": 29.79521492295215,
+        "mean_length": 8.788148148148148,
+        "near_pairs": 392,
+        "distinct_pairs": 1596
+      },
+      "near_B_minus_A_pp": 0.6681743421052637,
+      "near_B_minus_A_95pct_bootstrap_pp": [
+        -1.900796294923893,
+        3.198133690942163
+      ],
+      "reuse_B_minus_A_pp": -0.9833738848337388
+    },
+    "5-10": {
+      "n_reference": 145,
+      "reference": {
+        "near_pct": 5.47112462006079,
+        "reuse_pct": 41.5336617405583,
+        "mean_length": 8.594377510040161,
+        "near_pairs": 54,
+        "distinct_pairs": 987
+      },
+      "A": {
+        "near_pct": 19.964664310954063,
+        "reuse_pct": 38.08912607188468,
+        "mean_length": 9.031124497991968,
+        "near_pairs": 791,
+        "distinct_pairs": 3962
+      },
+      "B": {
+        "near_pct": 19.73789783364536,
+        "reuse_pct": 39.401660280970624,
+        "mean_length": 9.013052208835342,
+        "near_pairs": 738,
+        "distinct_pairs": 3739
+      },
+      "near_B_minus_A_pp": -0.22676647730870414,
+      "near_B_minus_A_95pct_bootstrap_pp": [
+        -3.226437099326668,
+        2.9898127429912265
+      ],
+      "reuse_B_minus_A_pp": 1.312534209085933
+    }
+  },
+  "dte_B_passed": 12,
+  "dte_B_cases": "one per size 2..10 + three edge cases",
+  "elapsed_s": 45.5470000000023,
+  "position_sha256": "e703416b7dc53862174d54dd132dfe6cce995ff4460c3cbca2a8c96fb7766756"
+}

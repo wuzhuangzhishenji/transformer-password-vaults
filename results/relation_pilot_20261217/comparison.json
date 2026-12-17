@@ -1,0 +1,383 @@
+{
+  "scope": "Synthetic functional experiment only. No security claims.",
+  "selected": "aux05",
+  "weight": 0.05,
+  "holdout": "test[2048:3072]",
+  "sampling_seeds": [
+    2701,
+    2702,
+    2703
+  ],
+  "pairing": "same entry counts and uniforms",
+  "nll": {
+    "control": {
+      "comparator": 1.8583846357920057,
+      "auxiliary": 1.8582923411590828,
+      "tokens": 29307,
+      "auxiliary_minus_comparator": -9.229463292277855e-05,
+      "ci95": [
+        -0.0001541753334495786,
+        -2.6813176124747733e-05
+      ]
+    },
+    "original": {
+      "comparator": 1.8878184518115435,
+      "auxiliary": 1.8582923411590828,
+      "tokens": 29307,
+      "auxiliary_minus_comparator": -0.029526110652460594,
+      "ci95": [
+        -0.03290968233498929,
+        -0.02613837127194801
+      ]
+    }
+  },
+  "groups": {
+    "control": {
+      "all": {
+        "n_reference": 1024,
+        "reference": {
+          "near_pct": 10.0,
+          "reuse_pct": 25.497233072916725,
+          "mean_length": 8.593126022913257,
+          "near_pairs": 170,
+          "distinct_pairs": 1700
+        },
+        "control": {
+          "near_pct": 18.57491739692573,
+          "reuse_pct": 21.01434616815476,
+          "mean_length": 8.487179487179487,
+          "near_pairs": 1293,
+          "distinct_pairs": 6961
+        },
+        "auxiliary": {
+          "near_pct": 17.30520878174774,
+          "reuse_pct": 21.20314825148811,
+          "mean_length": 8.486415711947627,
+          "near_pairs": 1206,
+          "distinct_pairs": 6969
+        },
+        "near_diff_pp": -1.26970861517799,
+        "near_diff_ci95_pp": [
+          -2.2386968971107475,
+          -0.2828039170190931
+        ],
+        "reuse_diff_pp": 0.18880208333333331
+      },
+      "2": {
+        "n_reference": 599,
+        "reference": {
+          "near_pct": 20.10723860589812,
+          "reuse_pct": 18.864774624373958,
+          "mean_length": 8.545075125208681,
+          "near_pairs": 75,
+          "distinct_pairs": 373
+        },
+        "control": {
+          "near_pct": 19.1722972972973,
+          "reuse_pct": 17.056204785754034,
+          "mean_length": 8.498052309404564,
+          "near_pairs": 227,
+          "distinct_pairs": 1184
+        },
+        "auxiliary": {
+          "near_pct": 19.286321155480035,
+          "reuse_pct": 17.250973845297718,
+          "mean_length": 8.488870339454646,
+          "near_pairs": 227,
+          "distinct_pairs": 1177
+        },
+        "near_diff_pp": 0.11402385818273686,
+        "near_diff_ci95_pp": [
+          -1.1467016214325088,
+          1.361755183332945
+        ],
+        "reuse_diff_pp": 0.1947690595436839
+      },
+      "3-4": {
+        "n_reference": 296,
+        "reference": {
+          "near_pct": 9.645669291338583,
+          "reuse_pct": 31.278153153153173,
+          "mean_length": 8.61015228426396,
+          "near_pairs": 49,
+          "distinct_pairs": 508
+        },
+        "control": {
+          "near_pct": 20.662768031189085,
+          "reuse_pct": 23.958333333333357,
+          "mean_length": 8.51404399323181,
+          "near_pairs": 424,
+          "distinct_pairs": 2052
+        },
+        "auxiliary": {
+          "near_pct": 20.595533498759306,
+          "reuse_pct": 24.38063063063065,
+          "mean_length": 8.494416243654822,
+          "near_pairs": 415,
+          "distinct_pairs": 2015
+        },
+        "near_diff_pp": -0.06723453242977939,
+        "near_diff_ci95_pp": [
+          -1.6271985897185084,
+          1.4385590819364826
+        ],
+        "reuse_diff_pp": 0.42229729729729726
+      },
+      "5-10": {
+        "n_reference": 129,
+        "reference": {
+          "near_pct": 5.616605616605616,
+          "reuse_pct": 43.029715762273895,
+          "mean_length": 8.639908256880734,
+          "near_pairs": 46,
+          "distinct_pairs": 819
+        },
+        "control": {
+          "near_pct": 17.23489932885906,
+          "reuse_pct": 32.638427464008885,
+          "mean_length": 8.441896024464832,
+          "near_pairs": 642,
+          "distinct_pairs": 3725
+        },
+        "auxiliary": {
+          "near_pct": 14.932486100079428,
+          "reuse_pct": 32.26375046142491,
+          "mean_length": 8.474006116207951,
+          "near_pairs": 564,
+          "distinct_pairs": 3777
+        },
+        "near_diff_pp": -2.302413228779633,
+        "near_diff_ci95_pp": [
+          -3.767549317309601,
+          -0.8554240246304344
+        ],
+        "reuse_diff_pp": -0.3746770025839795
+      }
+    },
+    "original": {
+      "all": {
+        "n_reference": 1024,
+        "reference": {
+          "near_pct": 10.0,
+          "reuse_pct": 25.497233072916725,
+          "mean_length": 8.593126022913257,
+          "near_pairs": 170,
+          "distinct_pairs": 1700
+        },
+        "original": {
+          "near_pct": 20.69455406471981,
+          "reuse_pct": 25.54838634672623,
+          "mean_length": 9.023240589198036,
+          "near_pairs": 1311,
+          "distinct_pairs": 6335
+        },
+        "auxiliary": {
+          "near_pct": 17.30520878174774,
+          "reuse_pct": 21.20314825148811,
+          "mean_length": 8.486415711947627,
+          "near_pairs": 1206,
+          "distinct_pairs": 6969
+        },
+        "near_diff_pp": -3.3893452829720694,
+        "near_diff_ci95_pp": [
+          -4.942877495890317,
+          -1.7978915004295637
+        ],
+        "reuse_diff_pp": -4.345238095238095
+      },
+      "2": {
+        "n_reference": 599,
+        "reference": {
+          "near_pct": 20.10723860589812,
+          "reuse_pct": 18.864774624373958,
+          "mean_length": 8.545075125208681,
+          "near_pairs": 75,
+          "distinct_pairs": 373
+        },
+        "original": {
+          "near_pct": 24.834123222748815,
+          "reuse_pct": 20.645520311630495,
+          "mean_length": 8.88397328881469,
+          "near_pairs": 262,
+          "distinct_pairs": 1055
+        },
+        "auxiliary": {
+          "near_pct": 19.286321155480035,
+          "reuse_pct": 17.250973845297718,
+          "mean_length": 8.488870339454646,
+          "near_pairs": 227,
+          "distinct_pairs": 1177
+        },
+        "near_diff_pp": -5.54780206726878,
+        "near_diff_ci95_pp": [
+          -8.424324551433031,
+          -2.94168933459603
+        ],
+        "reuse_diff_pp": -3.394546466332777
+      },
+      "3-4": {
+        "n_reference": 296,
+        "reference": {
+          "near_pct": 9.645669291338583,
+          "reuse_pct": 31.278153153153173,
+          "mean_length": 8.61015228426396,
+          "near_pairs": 49,
+          "distinct_pairs": 508
+        },
+        "original": {
+          "near_pct": 22.5825130283729,
+          "reuse_pct": 30.640015015015035,
+          "mean_length": 8.928257191201354,
+          "near_pairs": 390,
+          "distinct_pairs": 1727
+        },
+        "auxiliary": {
+          "near_pct": 20.595533498759306,
+          "reuse_pct": 24.38063063063065,
+          "mean_length": 8.494416243654822,
+          "near_pairs": 415,
+          "distinct_pairs": 2015
+        },
+        "near_diff_pp": -1.9869795296135955,
+        "near_diff_ci95_pp": [
+          -4.400310920200323,
+          0.47269835509438646
+        ],
+        "reuse_diff_pp": -6.2593843843843855
+      },
+      "5-10": {
+        "n_reference": 129,
+        "reference": {
+          "near_pct": 5.616605616605616,
+          "reuse_pct": 43.029715762273895,
+          "mean_length": 8.639908256880734,
+          "near_pairs": 46,
+          "distinct_pairs": 819
+        },
+        "original": {
+          "near_pct": 18.547706163805234,
+          "reuse_pct": 36.63129075919779,
+          "mean_length": 9.321865443425077,
+          "near_pairs": 659,
+          "distinct_pairs": 3553
+        },
+        "auxiliary": {
+          "near_pct": 14.932486100079428,
+          "reuse_pct": 32.26375046142491,
+          "mean_length": 8.474006116207951,
+          "near_pairs": 564,
+          "distinct_pairs": 3777
+        },
+        "near_diff_pp": -3.615220063725806,
+        "near_diff_ci95_pp": [
+          -5.911455805290493,
+          -1.1737197544390394
+        ],
+        "reuse_diff_pp": -4.367540297772856
+      }
+    }
+  },
+  "auxiliary_head": {
+    "labels": [
+      "reuse",
+      "variant",
+      "other"
+    ],
+    "counts_actual": [
+      920,
+      165,
+      946
+    ],
+    "counts_predicted": [
+      831,
+      0,
+      1200
+    ],
+    "confusion_actual_by_predicted": [
+      [
+        439,
+        0,
+        481
+      ],
+      [
+        36,
+        0,
+        129
+      ],
+      [
+        356,
+        0,
+        590
+      ]
+    ],
+    "accuracy": 0.5066469719350074,
+    "majority_accuracy": 0.465780403741999,
+    "macro_f1": 0.35042932020028844,
+    "f1": [
+      0.5014277555682467,
+      0.0,
+      0.5498602050326188
+    ],
+    "recall": [
+      0.4771739130434783,
+      0.0,
+      0.6236786469344608
+    ],
+    "precision": [
+      0.5282791817087846,
+      0.0,
+      0.49166666666666664
+    ],
+    "mean_probability": [
+      0.4517004136214364,
+      0.07513227247932217,
+      0.47316731389924144
+    ],
+    "mean_probability_by_true_class": [
+      [
+        0.46841142984761286,
+        0.07237602857202768,
+        0.45921254158035946
+      ],
+      [
+        0.40451787482653856,
+        0.08550026630759198,
+        0.5099818588658694
+      ],
+      [
+        0.443678197948155,
+        0.0760043923662634,
+        0.4803174096855816
+      ]
+    ]
+  },
+  "next_entry_percent": {
+    "reference": {
+      "reuse": 45.29788281634663,
+      "variant": 8.124076809453472,
+      "other": 46.5780403741999
+    },
+    "original": {
+      "reuse": 42.803216806171015,
+      "variant": 17.216477925488267,
+      "other": 39.98030526834072
+    },
+    "control": {
+      "reuse": 36.008534383719024,
+      "variant": 17.00311833251272,
+      "other": 46.988347283768256
+    },
+    "auxiliary": {
+      "reuse": 36.22189397669457,
+      "variant": 16.412276382734284,
+      "other": 47.36582964057115
+    }
+  },
+  "dte_passed": 12,
+  "dte_total": 12,
+  "elapsed_s": 62.63999999999942,
+  "hashes": {
+    "aux05": "15f4b558d603676daa410e12a25e273447760d88589724738ccecbd2319f2ec5",
+    "control": "4bc7e1ceec5144c74fc2974392896394cb1cf9c60fe0e836da807192ec26a5ce"
+  }
+}

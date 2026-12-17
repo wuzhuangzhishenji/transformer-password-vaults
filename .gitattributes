@@ -1,0 +1,3 @@
+scripts/vault_dte.py text eol=lf
+DTE_demo.cmd text eol=crlf
+*.bin binary

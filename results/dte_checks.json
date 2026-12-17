@@ -1,0 +1,20 @@
+{
+  "scope": "Synthetic data only. Functional checks, no encryption or security evaluation.",
+  "run": "20261128_164307_c1a19d",
+  "checkpoint_sha256": "537d30eed27fbcd465a4f2f1e6852345bcab7796d590b8ae628f133e244a74bd",
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "torch": "2.3.0+cu118",
+  "cache_parity": {
+    "max_absolute_difference": 1.430511474609375e-06,
+    "passed": true
+  },
+  "bytes_per_entry": 100,
+  "split": "first N synthetic test vaults",
+  "N": 32,
+  "exact_round_trips": 32,
+  "valid_random_decodes": 32,
+  "random_decode_checks": "entry count, length, printable ASCII",
+  "boundary_round_trips": 3,
+  "two_distinct_seeds_restore_demo": true,
+  "same_random_seed_decoded_twice": true
+}
